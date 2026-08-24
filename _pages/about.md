@@ -7,12 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-I am currently an Instructor at the University of Massachusetts Chan Medical School in the Department of Genomics and Computational Biology, advised by Dr. Zhiping Weng and Dr. William E. Theurkauf. I earned my Ph.D in Bioinformatics from Tongji University in 2020 and joined University of Massachusetts Chan Medical School as a postdoc at 2021.  
-My research has been broadly focuses on using computational methods to study somatic and germline transposon insertions and mutations in human and koala genomes:  
-- Polymorphic and somatic transposon insertions in human diseases.
-- Software development for detecting transposon insertions using whole genome sequencing data.
-- Transposon transcriptional and post-transcriptional silencing via the piRNA pathway.
-- Single-cell genomics and transcriptomics in human aging and neurodegenerative diseases.
+I am currently an Instructor** at the University of Massachusetts Chan Medical School in the Department of Genomics and Computational Biology, where I work with Dr. Zhiping Weng and Dr. William E. Theurkauf. I received my Ph.D. in Computational Biology from Tongji University in 2020 and joined UMass Chan as a postdoctoral fellow in 2021.  
+  
+My research combines computational genomics, evolutionary biology, and single-cell genomics to understand how **transposable elements (TEs)** shape genome evolution, gene regulation, and human disease. I develop computational methods and analyze large-scale genomic datasets across evolutionary, population, and cellular scales to investigate the biological functions and evolutionary impact of TEs.  
+My current research focuses on:  
+- Genome evolution and gene regulation mediated by TE.
+- Mechanisms of TE control in the germline.
+- Single-cell genomics of human aging and neurodegenerative diseases.
+- Computational methods for TE detection and analysis.
+
   
 Please find my CV [here](/files/CV.pdf).  
 
